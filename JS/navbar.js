@@ -26,6 +26,8 @@ document.addEventListener("DOMContentLoaded", function () {
             mobileMenu.classList.remove("active");
             menuToggle.setAttribute("aria-expanded", "false");
             mobileMenu.setAttribute("aria-hidden", "true");
+
+            
         });
     });
 
